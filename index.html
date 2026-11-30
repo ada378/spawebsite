@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nightly Spa &amp; Wellness | Luxury Massage &amp; Relaxation</title>
+  <meta name="description" content="Relax, refresh, and rejuvenate at Nightly Spa & Wellness. Book Swedish, Deep Tissue, Aromatherapy, and Hot Stone massages. Call 6290217207." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <span>Open Daily: 10:00 AM – 10:00 PM | Hygienic &amp; Peaceful Ambience</span>
+      <a href="tel:+916290217207">Call Now: +91 6290217207</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">✦</span>
+        <span>Nightly Spa</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="tel:+916290217207" class="btn btn-outline btn-sm">📞 6290217207</a>
+        <button type="button" class="btn btn-primary btn-sm" data-open-call-modal>Book Appointment</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">Wellness &amp; Relaxation Sanctuary</span>
+        <h1>Restore Your Body &amp; Mind With Authentic Spa Therapies</h1>
+        <p>
+          Experience soothing massage therapies, aromatic oils, and calm private rooms designed
+          to melt away stress and fatigue. Book your session in seconds via Call or WhatsApp.
+        </p>
+
+        <div class="hero-actions">
+          <a href="tel:+916290217207" class="btn btn-primary">📞 Call 6290217207</a>
+          <a href="https://wa.me/916290217207?text=Hello!%20I%20would%20like%20to%20book%20a%20spa%20session." target="_blank" rel="noopener" class="btn btn-whatsapp"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.31-1.65a11.86 11.86 0 0 0 5.75 1.47h.01c6.57 0 11.9-5.33 11.9-11.9a11.82 11.82 0 0 0-3.45-8.44zm-8.45 18.33h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.28c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.47-4.44 9.91-9.9 9.91zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg> WhatsApp Now</a>
+          <a href="services.html" class="btn btn-outline">View All Services</a>
+        </div>
+
+        <div class="hero-highlights">
+          <div class="highlight-item">
+            <strong>100% Hygienic</strong>
+            <span>Fresh linens &amp; sanitized rooms</span>
+          </div>
+          <div class="highlight-item">
+            <strong>Certified Staff</strong>
+            <span>Trained wellness therapists</span>
+          </div>
+          <div class="highlight-item">
+            <strong>Instant Booking</strong>
+            <span>Call 6290217207</span>
+          </div>
+        </div>
+
+        <div class="hero-photo-strip">
+          <img src="phtos/WhatsApp%20Image%202026-11-30%20at%2011.10.18%20PM.jpeg" alt="Spa Therapy Room" />
+          <img src="phtos/WhatsApp%20Image%202026-11-30%20at%2011.10.19%20PM.jpeg" alt="Aromatherapy Session" />
+          <img src="phtos/WhatsApp%20Image%202026-11-30%20at%2011.10.21%20PM.jpeg" alt="Relaxation Ambience" />
+        </div>
+      </div>
+
+      <!-- Quick WhatsApp Booking Form -->
+      <div class="booking-card">
+        <h2>Quick Appointment Booking</h2>
+        <p class="subtext">Fill out the form below — your booking details will open directly on WhatsApp.</p>
+
+        <form class="js-whatsapp-form">
+          <div class="form-group">
+            <label for="home-name">Your Name *</label>
+            <input type="text" id="home-name" name="name" class="form-control" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="home-phone">Mobile Number *</label>
+            <input type="tel" id="home-phone" name="phone" class="form-control" placeholder="e.g. 9876543210" required />
+          </div>
+
+          <div class="form-group">
+            <label for="home-service">Select Therapy</label>
+            <select id="home-service" name="service" class="form-control">
+              <option value="Swedish Relaxation Massage (60 Min)">Swedish Relaxation Massage (60 Min)</option>
+              <option value="Deep Tissue Therapy (60 Min)">Deep Tissue Therapy (60 Min)</option>
+              <option value="Aromatherapy Spa (60 Min)">Aromatherapy Spa (60 Min)</option>
+              <option value="Hot Stone Therapy (75 Min)">Hot Stone Therapy (75 Min)</option>
+              <option value="Traditional Thai Massage (60 Min)">Traditional Thai Massage (60 Min)</option>
+              <option value="Couple Wellness Package (90 Min)">Couple Wellness Package (90 Min)</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="home-date">Preferred Date</label>
+              <input type="date" id="home-date" name="date" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label for="home-time">Preferred Time</label>
+              <input type="time" id="home-time" name="time" class="form-control" />
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-whatsapp" style="width: 100%; margin-top: 6px;">
+            <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.31-1.65a11.86 11.86 0 0 0 5.75 1.47h.01c6.57 0 11.9-5.33 11.9-11.9a11.82 11.82 0 0 0-3.45-8.44zm-8.45 18.33h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.28c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.47-4.44 9.91-9.9 9.91zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg> Send Booking on WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Services -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Signature Spa Therapies</h2>
+        <p>Tailored treatments using natural essential oils and calming techniques for total relaxation.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <img src="phtos/WhatsApp%20Image%202026-11-30%20at%2011.10.18%20PM.jpeg" alt="Swedish Relaxation Massage" class="card-img" loading="lazy" />
+          <div class="card-body">
+            <span class="card-tag">60 Minutes</span>
+            <h3 class="card-title">Swedish Relaxation Massage</h3>
+            <p class="card-text">Gentle, flowing strokes to improve blood circulation, ease tension, and promote deep calm.</p>
+            <div class="card-footer">
+              <span class="price">₹1,499</span>
+              <a href="#" class="btn btn-primary btn-sm" data-wa-service="Swedish Relaxation Massage (60 Min)">Book Now</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="phtos/WhatsApp%20Image%202026-11-30%20at%2011.10.19%20PM.jpeg" alt="Aromatherapy Spa" class="card-img" loading="lazy" />
+          <div class="card-body">
+            <span class="card-tag">60 Minutes</span>
+            <h3 class="card-title">Aromatherapy Spa</h3>
+            <p class="card-text">Pure botanical essential oils paired with soothing massage to refresh your senses and skin.</p>
+            <div class="card-footer">
+              <span class="price">₹1,799</span>
+              <a href="#" class="btn btn-primary btn-sm" data-wa-service="Aromatherapy Spa (60 Min)">Book Now</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="phtos/WhatsApp%20Image%202026-11-30%20at%2011.10.20%20PM.jpeg" alt="Deep Tissue Therapy" class="card-img" loading="lazy" />
+          <div class="card-body">
+            <span class="card-tag">60 Minutes</span>
+            <h3 class="card-title">Deep Tissue Therapy</h3>
+            <p class="card-text">Focused pressure targeting stiff muscles, neck, and lower back pain for lasting relief.</p>
+            <div class="card-footer">
+              <span class="price">₹1,999</span>
+              <a href="#" class="btn btn-primary btn-sm" data-wa-service="Deep Tissue Therapy (60 Min)">Book Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align: center; margin-top: 32px;">
+        <a href="services.html" class="btn btn-outline">Explore All Spa Packages →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ambience & Gallery -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Spa Ambience</h2>
+        <p>Step into a serene, private, and hygienic wellness space crafted for your comfort.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="phtos/WhatsApp%20Image%202026-11-30%20at%2011.10.18%20PM%20(1).jpeg" alt="Spa Room Ambience" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="phtos/WhatsApp%20Image%202026-11-30%20at%2011.10.19%20PM%20(1).jpeg" alt="Wellness Therapy" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="phtos/WhatsApp%20Image%202026-11-30%20at%2011.10.20%20PM%20(1).jpeg" alt="Relaxation Lounge" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="phtos/WhatsApp%20Image%202026-11-30%20at%2011.10.21%20PM.jpeg" alt="Nightly Spa Interior" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Strip -->
+  <section class="section">
+    <div class="container" style="text-align: center;">
+      <h2 style="font-size: clamp(1.5rem, 3vw, 2.1rem); color: var(--primary-dark); margin-bottom: 10px;">
+        Ready to Unwind Today?
+      </h2>
+      <p style="color: var(--text-muted); max-width: 560px; margin: 0 auto 22px;">
+        Speak directly with our reception desk for same-day slots and special wellness offers.
+      </p>
+      <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 12px;">
+        <a href="tel:+916290217207" class="btn btn-primary">📞 Call 6290217207</a>
+        <button type="button" class="btn btn-outline" data-open-call-modal>View Quick Call Popup</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">Nightly Spa &amp; Wellness</h3>
+          <p>Dedicated to holistic relaxation, stress relief, and rejuvenating body care in a clean, peaceful environment.</p>
+        </div>
+        <div>
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Spa Services &amp; Pricing</a></li>
+            <li><a href="contact.html">Book &amp; Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Direct Contact</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+916290217207">📞 +91 6290217207</a></li>
+            <li><a href="https://wa.me/916290217207" target="_blank" rel="noopener"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.31-1.65a11.86 11.86 0 0 0 5.75 1.47h.01c6.57 0 11.9-5.33 11.9-11.9a11.82 11.82 0 0 0-3.45-8.44zm-8.45 18.33h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.28c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.47-4.44 9.91-9.9 9.91zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg> WhatsApp: 6290217207</a></li>
+            <li>🕒 Daily: 10:00 AM – 10:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Nightly Spa &amp; Wellness. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Action Buttons -->
+  <div class="floating-actions">
+    <a href="tel:+916290217207" class="float-btn float-call">📞 Call 6290217207</a>
+    <a href="https://wa.me/916290217207?text=Hello!%20I%20want%20to%20book%20a%20spa%20appointment." target="_blank" rel="noopener" class="float-btn float-wa"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.31-1.65a11.86 11.86 0 0 0 5.75 1.47h.01c6.57 0 11.9-5.33 11.9-11.9a11.82 11.82 0 0 0-3.45-8.44zm-8.45 18.33h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.28c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.47-4.44 9.91-9.9 9.91zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg> WhatsApp</a>
+  </div>
+
+  <!-- Call Number Popup Modal -->
+  <div class="modal-overlay" id="callModal" aria-hidden="true" role="dialog" aria-labelledby="callModalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close popup">&times;</button>
+      <span class="modal-badge">Instant Spa Booking</span>
+      <h2 id="callModalTitle" style="color: var(--primary-dark); font-size: 1.4rem;">Call or WhatsApp Us Now</h2>
+      <p style="color: var(--text-muted); font-size: 0.94rem; margin-top: 6px;">
+        Book your relaxing spa session today. Direct helpline:
+      </p>
+      <div class="modal-number">+91 6290217207</div>
+      <div class="modal-actions">
+        <a href="tel:+916290217207" class="btn btn-primary">📞 Call 6290217207 Now</a>
+        <a href="https://wa.me/916290217207?text=Hello!%20I%20would%20like%20to%20book%20a%20spa%20appointment." target="_blank" rel="noopener" class="btn btn-whatsapp"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.31-1.65a11.86 11.86 0 0 0 5.75 1.47h.01c6.57 0 11.9-5.33 11.9-11.9a11.82 11.82 0 0 0-3.45-8.44zm-8.45 18.33h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.28c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.47-4.44 9.91-9.9 9.91zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg> Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

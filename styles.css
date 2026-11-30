@@ -31,6 +31,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -38,6 +39,7 @@ body {
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.6;
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -814,5 +816,93 @@ textarea.form-control {
   .float-btn {
     padding: 10px 14px;
     font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .top-bar .container {
+    justify-content: center;
+    text-align: center;
+    font-size: 0.8rem;
+  }
+
+  .nav-wrap {
+    height: 64px;
+  }
+
+  .nav-links {
+    top: 64px;
+  }
+
+  .brand {
+    font-size: 1.1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-highlights {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .hero-photo-strip {
+    gap: 6px;
+  }
+
+  .hero-photo-strip img {
+    height: 76px;
+  }
+
+  .booking-card {
+    padding: 20px 16px;
+  }
+
+  .card-img {
+    height: 200px;
+  }
+
+  .card-footer {
+    flex-wrap: wrap;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .modal-box {
+    padding: 24px 18px;
+  }
+
+  .modal-number {
+    font-size: 1.45rem;
+  }
+
+  .floating-actions {
+    left: 12px;
+    right: 12px;
+    bottom: 10px;
+    flex-direction: row;
+  }
+
+  .float-btn {
+    flex: 1;
+    justify-content: center;
+    padding: 11px 10px;
+    font-size: 0.85rem;
+  }
+
+  .site-footer {
+    padding-bottom: 80px;
   }
 }
